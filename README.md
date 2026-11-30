@@ -1,6 +1,6 @@
 # solution-architecture-gallery
 
-Diagrams of common business system designs: client portal, single sign-on, access control, email automation.
+Diagrams of common business system designs: client portal, single sign-on, access control, email automation, audit logging and an access gate pattern.
 
 **Who this is for:** project managers, sponsors and team leads who need to understand, question or sign off a system design. You do not need to be an engineer. Each design has a diagram, a plain-English explanation, the main risks and the trade-offs.
 
