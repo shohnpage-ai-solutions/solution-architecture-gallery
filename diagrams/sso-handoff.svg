@@ -28,12 +28,12 @@
 <rect x="700" y="390" width="220" height="64" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
 <text x="810.0" y="418.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">New session on Site B</text>
 <text x="810.0" y="434.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(visitor is signed in)</text>
-<text x="247.9" y="271.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">1. Clicks link to Site B</text>
-<text x="293.0" y="122.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2. Issues token</text>
-<text x="370.0" y="195.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">3. Browser carries token</text>
-<text x="577.0" y="227.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">4. Shows token to Site B</text>
-<text x="876.0" y="210.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">5. Site B checks it</text>
-<text x="876.0" y="355.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">6. Starts a session</text>
+<text x="347.9" y="211.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">1. Clicks link to Site B</text>
+<text x="293.0" y="182.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2. Issues token</text>
+<text x="382.0" y="235.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">3. Browser carries token</text>
+<text x="605.0" y="207.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">4. Shows token to Site B</text>
+<text x="882.0" y="208.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">5. Site B checks it</text>
+<text x="738.0" y="353.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">6. Starts a session</text>
 <rect x="40" y="486" width="16" height="16" rx="4" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
 <text x="62" y="499" font-size="12" fill="#374151">Application or service</text>
 <rect x="242" y="486" width="16" height="16" rx="4" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>

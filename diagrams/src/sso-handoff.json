@@ -64,42 +64,43 @@
    "from": "user",
    "to": "a",
    "label": "1. Clicks link to Site B",
-   "lx": -60,
-   "ly": 22
+   "lx": 40,
+   "ly": -38
   },
   {
    "from": "a",
    "to": "tok",
    "label": "2. Issues token",
-   "ly": -10
+   "lx": 0,
+   "ly": 50
   },
   {
    "from": "tok",
    "to": "user",
    "label": "3. Browser carries token",
-   "lx": -100,
-   "ly": -50
+   "lx": -88,
+   "ly": -10
   },
   {
    "from": "user",
    "to": "b",
    "label": "4. Shows token to Site B",
-   "lx": -60,
-   "ly": -22
+   "lx": -32,
+   "ly": -42
   },
   {
    "from": "b",
    "to": "ver",
    "label": "5. Site B checks it",
-   "lx": 66,
-   "ly": 0
+   "lx": 72,
+   "ly": -2
   },
   {
    "from": "ver",
    "to": "sess",
    "label": "6. Starts a session",
-   "lx": 66,
-   "ly": 0
+   "lx": -72,
+   "ly": -2
   }
  ]
 }

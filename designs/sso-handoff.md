@@ -8,9 +8,10 @@ Let a visitor who is already signed in on one site move to a second site without
 ## How it works
 1. The visitor clicks a link on Site A that leads to Site B.
 2. Site A creates a **signed handoff token**: a small message that says who the visitor is, signed so it cannot be forged, valid for seconds, and usable once.
-3. The visitor's browser carries the token to Site B.
-4. Site B **checks the signature, the expiry and that the token has not been used before**.
-5. If all three pass, Site B starts its own new session for the visitor.
+3. The visitor's browser carries the token.
+4. The browser shows the token to Site B.
+5. Site B **checks the signature, the expiry and that the token has not been used before**.
+6. If all three pass, Site B starts its own new session for the visitor.
 
 This page shows the pattern only. It contains no addresses, keys or real settings.
 
