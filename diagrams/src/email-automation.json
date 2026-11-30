@@ -1,6 +1,6 @@
 {
  "title": "Email automation",
- "subtitle": "Events create messages. Rules decide who gets what. A person approves anything that leaves the organization.",
+ "subtitle": "Events create messages. Rules decide who gets what. At launch, a person approves every message that leaves the organization.",
  "width": 960,
  "height": 540,
  "nodes": [

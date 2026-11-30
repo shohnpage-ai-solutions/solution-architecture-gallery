@@ -28,4 +28,4 @@ Send the right message to the right person at the right time without someone wri
 - **An outside provider** is quicker to start than running mail servers, but you depend on it.
 
 ## Related decision
-[0004 A person approves every outward email](../docs/decisions/0004-human-approval-for-outward-email.md)
+[0004 A person approves every outward email at launch](../docs/decisions/0004-human-approval-for-outward-email.md)

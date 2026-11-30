@@ -1,4 +1,4 @@
-# Decision record 0004: A person approves every outward email
+# Decision record 0004: A person approves every outward email at launch
 
 - **Status:** Accepted
 - **Decided by:** the design owner and the sponsor
