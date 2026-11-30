@@ -10,4 +10,6 @@ Short notes explaining why a design choice was made, written so someone can unde
 | [0004](0004-human-approval-for-outward-email.md) | A person approves every outward email at launch |
 | [0005](0005-encrypt-content-not-script-check.md) | Encrypt the content instead of hiding it with a script check |
 
+**These records are illustrative.** They are written for the generic designs in this gallery, so they carry no dates and name the decider by role.
+
 **Rule:** never edit an old record. If a decision changes, write a new record and mark the old one "Replaced by".
