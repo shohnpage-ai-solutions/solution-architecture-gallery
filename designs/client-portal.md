@@ -2,6 +2,8 @@
 
 ![Client portal diagram](../diagrams/client-portal.png)
 
+*The diagram shows the main parts only. The audit log and the message queue the safeguards below rely on are drawn in their own designs: [audit logging](audit-logging.md) and [email automation](email-automation.md).*
+
 ## Purpose
 Give clients a place to see their own information and send requests, while staff manage the same records through a separate console. One set of business rules sits behind both, so the two front doors never disagree.
 
