@@ -72,12 +72,12 @@
   {
    "from": "ev",
    "to": "q",
-   "label": "adds a message"
+   "label": "adds one"
   },
   {
    "from": "q",
    "to": "rules",
-   "label": "picks the next one"
+   "label": "picks next"
   },
   {
    "from": "rules",

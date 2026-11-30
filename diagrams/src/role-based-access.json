@@ -1,6 +1,6 @@
 {
  "title": "Role-based access",
- "subtitle": "People get a role. The role decides what they may do. Every request is checked and recorded.",
+ "subtitle": "People get a role, and the role decides what they may do. Every request goes through the same five steps.",
  "width": 960,
  "height": 560,
  "nodes": [
@@ -219,6 +219,18 @@
   {
    "from": "f4",
    "to": "f5"
+  }
+ ],
+ "notes": [
+  {
+   "text": "WHO MAY DO WHAT",
+   "x": 40,
+   "y": 88
+  },
+  {
+   "text": "WHAT HAPPENS ON EVERY REQUEST",
+   "x": 40,
+   "y": 396
   }
  ]
 }

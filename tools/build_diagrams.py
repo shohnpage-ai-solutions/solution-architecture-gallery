@@ -7,6 +7,7 @@ Usage:
 
 A source file lists boxes ("nodes") and arrows ("edges"). Edit the numbers to move a box.
 Optional per-arrow label nudges: "lx" and "ly" shift the label sideways and up or down.
+Optional "notes": [{"text", "x", "y"}] adds a bold caption, used to group boxes.
 
 The check has two parts:
   layout  no box overlaps another, no arrow crosses another, no label sits on a box or on another arrow
@@ -85,6 +86,8 @@ def draw(spec):
             s.append(f'<text x="{n["x"] + n["w"] / 2}" y="{y0 + i * lh:.1f}" font-size="13" font-weight="{weight}" text-anchor="middle" fill="#111827">{escape(ln)}</text>')
     for e, x0, y0, x1, y1, mx, my in labels:  # labels last, so no box can cover one
         s.append(f'<text x="{mx:.1f}" y="{my:.1f}" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">{escape(e["label"])}</text>')
+    for note in spec.get("notes", []):  # plain captions that group the boxes
+        s.append(f'<text x="{note["x"]}" y="{note["y"]}" font-size="13" font-weight="700" letter-spacing="0.6" fill="#4B5563">{escape(note["text"])}</text>')
     x = 40
     for k in used:
         fill, stroke, name = KINDS[k]
@@ -142,6 +145,11 @@ def layout_problems(spec):
     for n in ns:  # text must fit inside its box
         widest = max((7.0 if i == 0 else 6.2) * len(t) for i, t in enumerate(n["label"].split("\n")))  # bold first line, regular below
         if widest + 20 > n["w"]: bad.append(f"box {n['id']}: text too wide for the box")
+    for note in spec.get("notes", []):
+        x0, y0, x1, y1 = note["x"], note["y"] - 14, note["x"] + 8.2 * len(note["text"]), note["y"] + 4
+        if x1 > W: bad.append(f"caption '{note['text']}' runs off the canvas")
+        for n in ns:
+            if x0 < n["x"] + n["w"] and n["x"] < x1 and y0 < n["y"] + n["h"] and n["y"] < y1: bad.append(f"caption '{note['text']}' overlaps box {n['id']}")
     segs, labels = geometry(spec)
     for i, (e1, a1, a2) in enumerate(segs):
         for e2, b1, b2 in segs[i + 1:]:
