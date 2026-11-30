@@ -1,0 +1,224 @@
+{
+ "title": "Role-based access",
+ "subtitle": "People get a role. The role decides what they may do. Every request is checked and recorded.",
+ "width": 960,
+ "height": 560,
+ "nodes": [
+  {
+   "id": "u1",
+   "label": "Administrator",
+   "kind": "person",
+   "x": 40,
+   "y": 100,
+   "w": 150,
+   "h": 56
+  },
+  {
+   "id": "u2",
+   "label": "Staff member",
+   "kind": "person",
+   "x": 40,
+   "y": 190,
+   "w": 150,
+   "h": 56
+  },
+  {
+   "id": "u3",
+   "label": "Client",
+   "kind": "person",
+   "x": 40,
+   "y": 280,
+   "w": 150,
+   "h": 56
+  },
+  {
+   "id": "r1",
+   "label": "Role: Admin",
+   "kind": "control",
+   "x": 290,
+   "y": 100,
+   "w": 150,
+   "h": 56
+  },
+  {
+   "id": "r2",
+   "label": "Role: Staff",
+   "kind": "control",
+   "x": 290,
+   "y": 190,
+   "w": 150,
+   "h": 56
+  },
+  {
+   "id": "r3",
+   "label": "Role: Client",
+   "kind": "control",
+   "x": 290,
+   "y": 280,
+   "w": 150,
+   "h": 56
+  },
+  {
+   "id": "p1",
+   "label": "Manage everything",
+   "kind": "app",
+   "x": 540,
+   "y": 100,
+   "w": 170,
+   "h": 56
+  },
+  {
+   "id": "p2",
+   "label": "Edit assigned\nrecords",
+   "kind": "app",
+   "x": 540,
+   "y": 190,
+   "w": 170,
+   "h": 56
+  },
+  {
+   "id": "p3",
+   "label": "View own records",
+   "kind": "app",
+   "x": 540,
+   "y": 280,
+   "w": 170,
+   "h": 56
+  },
+  {
+   "id": "d1",
+   "label": "All records",
+   "kind": "data",
+   "x": 790,
+   "y": 100,
+   "w": 130,
+   "h": 56
+  },
+  {
+   "id": "d2",
+   "label": "Assigned\nrecords",
+   "kind": "data",
+   "x": 790,
+   "y": 190,
+   "w": 130,
+   "h": 56
+  },
+  {
+   "id": "d3",
+   "label": "Own records",
+   "kind": "data",
+   "x": 790,
+   "y": 280,
+   "w": 130,
+   "h": 56
+  },
+  {
+   "id": "f1",
+   "label": "1. Request\narrives",
+   "kind": "person",
+   "x": 40,
+   "y": 420,
+   "w": 120,
+   "h": 60
+  },
+  {
+   "id": "f2",
+   "label": "2. Who are you?\n(sign-in)",
+   "kind": "control",
+   "x": 210,
+   "y": 420,
+   "w": 140,
+   "h": 60
+  },
+  {
+   "id": "f3",
+   "label": "3. What may you do?\n(role)",
+   "kind": "control",
+   "x": 400,
+   "y": 420,
+   "w": 160,
+   "h": 60
+  },
+  {
+   "id": "f4",
+   "label": "4. Allow\nor deny",
+   "kind": "app",
+   "x": 610,
+   "y": 420,
+   "w": 130,
+   "h": 60
+  },
+  {
+   "id": "f5",
+   "label": "5. Write to\nthe audit log",
+   "kind": "data",
+   "x": 790,
+   "y": 420,
+   "w": 140,
+   "h": 60
+  }
+ ],
+ "edges": [
+  {
+   "from": "u1",
+   "to": "r1",
+   "label": "has"
+  },
+  {
+   "from": "u2",
+   "to": "r2",
+   "label": "has"
+  },
+  {
+   "from": "u3",
+   "to": "r3",
+   "label": "has"
+  },
+  {
+   "from": "r1",
+   "to": "p1",
+   "label": "may"
+  },
+  {
+   "from": "r2",
+   "to": "p2",
+   "label": "may"
+  },
+  {
+   "from": "r3",
+   "to": "p3",
+   "label": "may"
+  },
+  {
+   "from": "p1",
+   "to": "d1",
+   "label": "on"
+  },
+  {
+   "from": "p2",
+   "to": "d2",
+   "label": "on"
+  },
+  {
+   "from": "p3",
+   "to": "d3",
+   "label": "on"
+  },
+  {
+   "from": "f1",
+   "to": "f2"
+  },
+  {
+   "from": "f2",
+   "to": "f3"
+  },
+  {
+   "from": "f3",
+   "to": "f4"
+  },
+  {
+   "from": "f4",
+   "to": "f5"
+  }
+ ]
+}

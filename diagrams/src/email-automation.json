@@ -1,0 +1,110 @@
+{
+ "title": "Email automation",
+ "subtitle": "Events create messages. Rules decide who gets what. A person approves anything that leaves the organization.",
+ "width": 960,
+ "height": 540,
+ "nodes": [
+  {
+   "id": "ev",
+   "label": "Triggering event\n(sign-up, invoice due)",
+   "kind": "app",
+   "x": 40,
+   "y": 100,
+   "w": 190,
+   "h": 64
+  },
+  {
+   "id": "q",
+   "label": "Message queue\n(waiting list)",
+   "kind": "data",
+   "x": 340,
+   "y": 100,
+   "w": 170,
+   "h": 64
+  },
+  {
+   "id": "rules",
+   "label": "Templates and rules\n(who gets what)",
+   "kind": "app",
+   "x": 640,
+   "y": 100,
+   "w": 200,
+   "h": 64
+  },
+  {
+   "id": "appr",
+   "label": "Human approval\n(outward messages)",
+   "kind": "control",
+   "x": 640,
+   "y": 260,
+   "w": 200,
+   "h": 64
+  },
+  {
+   "id": "prov",
+   "label": "Email provider\n(sends the message)",
+   "kind": "external",
+   "x": 340,
+   "y": 260,
+   "w": 190,
+   "h": 64
+  },
+  {
+   "id": "rec",
+   "label": "Recipient",
+   "kind": "person",
+   "x": 40,
+   "y": 260,
+   "w": 190,
+   "h": 64
+  },
+  {
+   "id": "log",
+   "label": "Delivery log\n(sent, bounced, opened)",
+   "kind": "data",
+   "x": 340,
+   "y": 410,
+   "w": 190,
+   "h": 64
+  }
+ ],
+ "edges": [
+  {
+   "from": "ev",
+   "to": "q",
+   "label": "adds a message"
+  },
+  {
+   "from": "q",
+   "to": "rules",
+   "label": "picks the next one"
+  },
+  {
+   "from": "rules",
+   "to": "appr",
+   "label": "draft ready",
+   "lx": 40,
+   "ly": 0
+  },
+  {
+   "from": "appr",
+   "to": "prov",
+   "label": "approved",
+   "ly": -10
+  },
+  {
+   "from": "prov",
+   "to": "rec",
+   "label": "delivers",
+   "ly": -10
+  },
+  {
+   "from": "prov",
+   "to": "log",
+   "label": "reports back",
+   "dashed": true,
+   "lx": 52,
+   "ly": 0
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Access gate pattern",
+  "subtitle": "Pattern only. The server holds scrambled content, and only a correct password in the visitor's browser can unscramble it.",
+  "width": 960, "height": 540,
+  "nodes": [
+    {"id": "srv", "label": "Server\n(holds scrambled file only)", "kind": "data", "x": 290, "y": 90, "w": 230, "h": 64},
+    {"id": "vis", "label": "Visitor\n(web browser)", "kind": "person", "x": 30, "y": 230, "w": 140, "h": 64},
+    {"id": "gate", "label": "Gate page\n(no readable content)", "kind": "app", "x": 290, "y": 230, "w": 230, "h": 64},
+    {"id": "key", "label": "Browser derives a key\nfrom the password", "kind": "control", "x": 650, "y": 230, "w": 230, "h": 64},
+    {"id": "dec", "label": "Browser unscrambles\nthe content", "kind": "control", "x": 650, "y": 380, "w": 230, "h": 64},
+    {"id": "show", "label": "Readable page\nshown to the visitor", "kind": "app", "x": 350, "y": 380, "w": 200, "h": 64},
+    {"id": "mem", "label": "Remembered device\n(key kept, never the password)", "kind": "data", "x": 30, "y": 380, "w": 250, "h": 64}
+  ],
+  "edges": [
+    {"from": "srv", "to": "gate", "label": "sends the scrambled file", "lx": 82, "ly": 0},
+    {"from": "vis", "to": "gate", "label": "opens it"},
+    {"from": "gate", "to": "key", "label": "types password", "ly": -10},
+    {"from": "key", "to": "dec", "label": "key", "lx": 22, "ly": 0},
+    {"from": "dec", "to": "show", "label": "if it fits", "ly": -10},
+    {"from": "show", "to": "mem", "label": "optional", "dashed": true, "ly": -10}
+  ]
+}
