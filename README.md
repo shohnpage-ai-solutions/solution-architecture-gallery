@@ -36,7 +36,7 @@ python3 tools/build_diagrams.py build
 python3 tools/build_diagrams.py check
 ```
 
-`build` needs Python 3 and Google Chrome or Chromium (it renders the PNG in the background without opening a window, and looks for the browser in the usual places; set the `CHROME` environment variable to point at another one). `check` also needs the Pillow library. It confirms that no box overlaps another, no arrows cross, no label sits on a box or line, and that every box really appears in the finished picture.
+`build` needs Python 3 and Google Chrome or Chromium (it renders the PNG in the background without opening a window, and looks for the browser in the usual places; set the `CHROME` environment variable to point at another one). `check` also needs the Pillow library. It confirms that no box overlaps another, no arrows cross, no label sits on a box or line, and that each box's colour appears in the finished picture. It cannot judge whether a diagram is easy to read, so look at the pictures as well.
 
 ## What is deliberately not here
 
