@@ -24,7 +24,7 @@ Send the right message to the right person at the right time without someone wri
 
 ## Trade-offs
 - **Human approval** slows things down but prevents the mistakes that are hardest to take back.
-- **A queue** smooths out spikes and survives provider outages, but adds a delay and one more thing to monitor.
+- **A queue** smooths out spikes and survives provider outages, and a failed send can be retried from it, but it adds a delay and one more thing to monitor.
 - **An outside provider** is quicker to start than running mail servers, but you depend on it.
 
 ## Related decision
